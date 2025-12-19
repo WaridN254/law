@@ -21,3 +21,7 @@ pnpm-debug.log*
 
 # typescript build cache
 tsconfig.tsbuildinfo
+node_modules/
+.next/
+tsconfig.tsbuildinfo
+.env*
